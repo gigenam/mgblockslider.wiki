@@ -276,9 +276,8 @@ el sitio público.
 
 Empecemos con el editor, los controles. Ve a la carpeta del plugin y encontraras
 una carpeta llamada `languages`. Copia y pega el archivo `mgblockslider-es_AR-mgblockslider-slider-editor-script.json` 
-y cambia el código de idioma en el nombre. Por ejemplo, para Alemania:
-
-> `mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
+y cambia el código de idioma en el nombre. Por ejemplo, para Alemania: 
+`mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
 
 Luego abre el archivo y cambia el atributo `lang` en la linea 10 con `de_DE` y
 todas las cadenas de texto en español.
