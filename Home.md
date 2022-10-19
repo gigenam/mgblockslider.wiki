@@ -149,7 +149,7 @@ Changes will apply after you save.
 
 ## Slides
 
-The slides don't have any custom options, if you want to add background, spacing,
+The slides don't have any custom option If you want to add background, spacing,
 etc. Do it in the inner blocks you add.
 
 For example, add a paragraph and set up the custom styles in that block. Want
