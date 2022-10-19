@@ -10,6 +10,7 @@ Here you can learn how to use and customize this simple plugin.
 - [Options](#options)
   - [Slides](#slides)
 - [Advanced customization](#advanced-customization)
+  - [Thumbnails](#thumbnails)
 - [Translations](#translations)
 
 <br>
@@ -177,10 +178,10 @@ custom arrows. Add your image to that theme and in the CSS styles add this:
 ```css
 .wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__control__arrow {
   /* default styles. */
-  background: url(path-to-your-image.ext) no-repeat center/contain;
+  background: url("path/to/image.ext") no-repeat center/contain;
 
   /* only change the image. */
-  background-image: url(path-to-your-image.ext);
+  background-image: url("path/to/image.ext");
 
   /* add background. */
   background-color: #123456;
@@ -229,6 +230,28 @@ As you can see, this slider work with three principal classes in terms of transi
 - and the next slide (`.wp-block-mgblockslider-slide__next`)
 
 With this three classes you can make all kind of animations. Have fun!
+
+<br>
+
+## Thumbnails
+
+When you add content without images and the [thumbnails](#navigations) navigation
+is active, or when you have videos, you'll see a generic preview for each type.
+To change it, go to the `img` folder inside the plugin, copy the images `img-thumb.jpg`
+and `video-thumb.jpg` and paste them in your theme. Then you just need to add
+the next CSS styles:
+
+```css
+/** Images */
+.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--img {
+  background: url("path/to/img-thumb.jpg") no-repeat center/cover;
+}
+
+/** Videos */
+.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--video {
+  background: url("path/to/video-thumb.jpg") no-repeat center/cover;
+}
+```
 
 <br>
 
