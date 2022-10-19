@@ -12,7 +12,7 @@ Here you can learn how to use and customize this simple plugin.
 
 <br>
 
-## First setup.
+## First setup
 
 Once you installed and activated, you can go to a page or post or widgets section.
 Inside, just add a new block and go to the **multimedia** category, or start
@@ -61,7 +61,7 @@ bit more personal.
 Select the main block and go to the **Setting panel** in the right (if you don't
 see it, click in the cog icon in the top right corner of the editor).
 
-Now you can a couple of panels. Let's star for top to bottom (excluding help).
+Now you have a couple of panels. Let's star for top to bottom (excluding help).
 
 <br> 
 
@@ -72,11 +72,11 @@ Now you can a couple of panels. Let's star for top to bottom (excluding help).
 **Auto hide arrows**: Show the arrows only when put the mouse cursos over. Or
 when you click it on mobiles.
 
-**Arrows type**: You can select three. Default, square and circle.
+**Arrows type**: You can select three. Default, square, and circle.
 
 **Pagination dots**: Add or remove one dot navigation per slide at the bottom.
 
-**Auto hide dots**: Show the dots only when put the mouse cursos over. Or
+**Auto hide dots**: Show the dots only when put the mouse cursor over. Or
 when you click it on mobiles.
 
 **Paginations type**: You can select four. Circles, squares, circle with background
@@ -248,9 +248,9 @@ Then, open the file and change the `lang` attribute in the line 10 with `de_DE`
 and all the Spanish strings.
 
 Now for the front end. The easy way to do this is with the application [PoEdit](https://poedit.net).
-Open the `mgblockslider-es_AR.po` and save it with your lang code (Again with German,
-`mgblockslider-de_DE.po`). Edit all strings and save. After that, you need to have
-another file with `.mo` extension.
+Open the `mgblockslider-es_AR.po` and save it with your language code (Again, 
+with German, `mgblockslider-de_DE.po`). Edit all strings and save. After that, 
+you need to have another file with `.mo` extension.
 
 Alternative, you can use [Loco Translate](https://wordpress.org/plugins/loco-translate/)
 inside your WordPress installation for the `.po` and `.mo` files.
