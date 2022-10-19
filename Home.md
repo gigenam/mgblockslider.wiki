@@ -266,8 +266,7 @@ front-end site.
 Let's start with the editor, the controls. Go to the plugin folder and you will
 find a `language` folder. Copy and paste the `mgblockslider-es_AR-mgblockslider-slider-editor-script.json`
 and change the language code in the name. For example, if you are from Germany:
-
-> `mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
+`mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
 
 Then, open the file and change the `lang` attribute in the line 10 with `de_DE`
 and all the Spanish strings.
