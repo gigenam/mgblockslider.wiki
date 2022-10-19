@@ -244,7 +244,7 @@ Con estas tres clases puedes crear todo tipo de animaciones. Que te diviertas!
 <br>
 
 
-## Miniaturas
+### Miniaturas
 
 Cuando agregas contenido sin imágenes y tienes la navegación de [miniaturas](#navegaciones)
 activada, o cuando agregas videos, verás una vista previa genérica para cada tipo.
