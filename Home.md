@@ -233,7 +233,7 @@ With this three classes you can make all kind of animations. Have fun!
 
 <br>
 
-## Thumbnails
+### Thumbnails
 
 When you add content without images and the [thumbnails](#navigations) navigation
 is active, or when you have videos, you'll see a generic preview for each type.
