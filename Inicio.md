@@ -288,4 +288,4 @@ para Alemán, `mgblockslider-de_DE.po`). Edita todas las cadenas de texto y salv
 Después de eso, tienes que tener otro archivo igual con la extensión `.mo`.
 
 Como alternativa, puedes usar [Loco Translate](https://wordpress.org/plugins/loco-translate/)
-dentro de tu instalación de WordPress installation para los archivos `.po` y `.mo`.
+dentro de tu instalación de WordPress para los archivos `.po` y `.mo`.
