@@ -1,6 +1,6 @@
 [Read in english](https://github.com/gigenam/mgblockslider/wiki)
 
-# Bienvenido a ña Wiki de MG Block Slider!
+# Bienvenido a la Wiki de MG Block Slider!
 
 Aquí puedes aprender a usar y personalizar este simple plugin.
 
@@ -10,6 +10,7 @@ Aquí puedes aprender a usar y personalizar este simple plugin.
 - [Opciones](#opciones)
   - [Slides](#slides)
 - [Personalizaciones avanzadas](#personalizaciones-avanzadas)
+  - [Miniaturas](#Miniaturas)
 - [Traducciones](#traducciones)
 
 <br>
@@ -185,10 +186,10 @@ CSS agrega esto:
 ```css
 .wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__control__arrow {
   /* estilos por defecto. */
-  background: url(path-to-your-image.ext) no-repeat center/contain;
+  background: url(ruta/a/imagen.ext) no-repeat center/contain;
 
   /* solo se cambia la imagen. */
-  background-image: url(path-to-your-image.ext);
+  background-image: url(ruta/a/imagen.ext);
 
   /* agregar color de fondo. */
   background-color: #123456;
@@ -216,7 +217,7 @@ Déjame mostrarte con el ejemplo de deslizar (o slide), para que puedas modifica
 como quieras.
 
 ```css
-/** Perdón por los largos selectores, es para evitar sobreescrituras. */
+/** Perdón por los selectores largos, es para evitar sobreescrituras. */
 
 .wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__container.is-slide .wp-block-mgblockslider-slide__prev {
   transform: translate3d(-100%, 0, 0);
@@ -239,6 +240,31 @@ Como puedes ver, este slider funciona principalmente con tres clases para transi
 - Tarjeta siguiente (`.wp-block-mgblockslider-slide__next`)
 
 Con estas tres clases puedes crear todo tipo de animaciones. Que te diviertas!
+
+<br>
+
+
+## Miniaturas
+
+Cuando agregas contenido sin imágenes y tienes la navegación de [miniaturas](#navegaciones)
+activada, o cuando agregas videos, verás una vista previa genérica para cada tipo.
+Para cambiarlas, ve a la carpeta `img` dentro del plugin copia las imágenes
+`img-thumb.jpg` y `video-thumb.jpg` y pegalas en tu tema. Luego solo tienes
+que agregar los siguientes estilos:
+
+```css
+/** Imágenes */
+.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--img {
+  background: url("ruta/a/img-thumb.jpg") no-repeat center/cover;
+}
+
+/** Videos */
+.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--video {
+  background: url("ruta/a/video-thumb.jpg") no-repeat center/cover;
+}
+```
+
+
 
 <br>
 
