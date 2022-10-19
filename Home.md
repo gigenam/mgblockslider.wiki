@@ -1,3 +1,5 @@
+[Leer en español](https://github.com/gigenam/mgblockslider/wiki/Inicio)
+
 # Welcome to the MG Block Slider Wiki!
 
 Here you can learn how to use and customize this simple plugin.
