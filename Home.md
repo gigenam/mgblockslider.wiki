@@ -176,7 +176,7 @@ Lets supposed you have your child theme to make all the modifications and want
 custom arrows. Add your image to that theme and in the CSS styles add this:
 
 ```css
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__control__arrow {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__control__arrow {
   /* default styles. */
   background: url("path/to/image.ext") no-repeat center/contain;
 
@@ -192,7 +192,7 @@ In the case of arrows, by default, the left arrow has a `transform: rotate(180de
 So you can add only one image, but you can change this too:
 
 ```css
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__control__arrow--prev {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__control__arrow--prev {
   transform: rotate(0);
 }
 ```
@@ -209,25 +209,25 @@ the swipe (or slide) example, so you can modify as you like.
 ```css
 /** Sorry for the long selectors, is to prevent problems. */
 
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__container.is-slide .wp-block-mgblockslider-slide__prev {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__container.is-slide .wp-block-mg-block-slider-slide__prev {
   transform: translate3d(-100%, 0, 0);
 }
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__container.is-slide .wp-block-mgblockslider-slide__next {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__container.is-slide .wp-block-mg-block-slider-slide__next {
   transform: translate3d(100%, 0, 0);
 }
 ```
 
 Just search in the `slider.css` file for:
 
-- `.wp-block-mgblockslider-slider__container.is-slide`
-- `.wp-block-mgblockslider-slider__container.is-fade`
-- `.wp-block-mgblockslider-slider__container.is-cards`
+- `.wp-block-mg-block-slider-slider__container.is-slide`
+- `.wp-block-mg-block-slider-slider__container.is-fade`
+- `.wp-block-mg-block-slider-slider__container.is-cards`
 
 As you can see, this slider work with three principal classes in terms of transitions.
 
-- You have the current slide (`.wp-block-mgblockslider-slide__current`)
-- the previous slide (`.wp-block-mgblockslider-slide__prev`)
-- and the next slide (`.wp-block-mgblockslider-slide__next`)
+- You have the current slide (`.wp-block-mg-block-slider-slide__current`)
+- the previous slide (`.wp-block-mg-block-slider-slide__prev`)
+- and the next slide (`.wp-block-mg-block-slider-slide__next`)
 
 With this three classes you can make all kind of animations. Have fun!
 
@@ -243,12 +243,12 @@ the next CSS styles:
 
 ```css
 /** Images */
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--img {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__thumbnails .wp-block-mg-block-slider-slider__thumb--img {
   background: url("path/to/img-thumb.jpg") no-repeat center/cover;
 }
 
 /** Videos */
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--video {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__thumbnails .wp-block-mg-block-slider-slider__thumb--video {
   background: url("path/to/video-thumb.jpg") no-repeat center/cover;
 }
 ```
