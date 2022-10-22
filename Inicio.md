@@ -184,7 +184,7 @@ y quieres las flechas personalizadas. Agrega tu imagen al tema y en el archivo
 CSS agrega esto:
 
 ```css
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__control__arrow {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__control__arrow {
   /* estilos por defecto. */
   background: url("ruta/a/imagen.ext") no-repeat center/contain;
 
@@ -201,7 +201,7 @@ De esta forma sólo necesitas una imagen, pero puedes cambiar esto también:
 
 ```css
 .wp-block-mgblockslider-slider
-  .wp-block-mgblockslider-slider__control__arrow--prev {
+  .wp-block-mg-block-slider-slider__control__arrow--prev {
   transform: rotate(0);
 }
 ```
@@ -219,25 +219,25 @@ como quieras.
 ```css
 /** Perdón por los selectores largos, es para evitar sobreescrituras. */
 
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__container.is-slide .wp-block-mgblockslider-slide__prev {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__container.is-slide .wp-block-mg-block-slider-slide__prev {
   transform: translate3d(-100%, 0, 0);
 }
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__container.is-slide .wp-block-mgblockslider-slide__next {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__container.is-slide .wp-block-mg-block-slider-slide__next {
   transform: translate3d(100%, 0, 0);
 }
 ```
 
 Puedes buscar en el archivo `slider.css`:
 
-- `.wp-block-mgblockslider-slider__container.is-slide`
-- `.wp-block-mgblockslider-slider__container.is-fade`
-- `.wp-block-mgblockslider-slider__container.is-cards`
+- `.wp-block-mg-block-slider-slider__container.is-slide`
+- `.wp-block-mg-block-slider-slider__container.is-fade`
+- `.wp-block-mg-block-slider-slider__container.is-cards`
 
 Como puedes ver, este slider funciona principalmente con tres clases para transiciones.
 
-- Tarjeta actual (`.wp-block-mgblockslider-slide__current`)
-- Tarjeta anterior (`.wp-block-mgblockslider-slide__prev`)
-- Tarjeta siguiente (`.wp-block-mgblockslider-slide__next`)
+- Tarjeta actual (`.wp-block-mg-block-slider-slide__current`)
+- Tarjeta anterior (`.wp-block-mg-block-slider-slide__prev`)
+- Tarjeta siguiente (`.wp-block-mg-block-slider-slide__next`)
 
 Con estas tres clases puedes crear todo tipo de animaciones. Que te diviertas!
 
@@ -254,12 +254,12 @@ que agregar los siguientes estilos:
 
 ```css
 /** Imágenes */
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--img {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__thumbnails .wp-block-mg-block-slider-slider__thumb--img {
   background: url("ruta/a/img-thumb.jpg") no-repeat center/cover;
 }
 
 /** Videos */
-.wp-block-mgblockslider-slider .wp-block-mgblockslider-slider__thumbnails .wp-block-mgblockslider-slider__thumb--video {
+.wp-block-mg-block-slider-slider .wp-block-mg-block-slider-slider__thumbnails .wp-block-mg-block-slider-slider__thumb--video {
   background: url("ruta/a/video-thumb.jpg") no-repeat center/cover;
 }
 ```
@@ -275,16 +275,16 @@ Para crear una nueva traducción, necesitas 3 archivos, 1 para el editor y dos p
 el sitio público.
 
 Empecemos con el editor, los controles. Ve a la carpeta del plugin y encontraras
-una carpeta llamada `languages`. Copia y pega el archivo `mgblockslider-es_AR-mgblockslider-slider-editor-script.json` 
+una carpeta llamada `languages`. Copia y pega el archivo `mg-block-slider-es_AR-mg-block-slider-slider-editor-script.json` 
 y cambia el código de idioma en el nombre. Por ejemplo, para Alemania: 
-`mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
+`mg-block-slider-de_DE-mg-block-slider-slider-editor-script.json`
 
 Luego abre el archivo y cambia el atributo `lang` en la linea 10 con `de_DE` y
 todas las cadenas de texto en español.
 
 Ahora para el sitio. La forma más fácil es con la aplicación [PoEdit](https://poedit.net).
-Abre el archivo `mgblockslider-es_AR.po` y guarda con el nuevo código (De nuevo
-para Alemán, `mgblockslider-de_DE.po`). Edita todas las cadenas de texto y salva.
+Abre el archivo `mg-block-slider-es_AR.po` y guarda con el nuevo código (De nuevo
+para Alemán, `mg-block-slider-de_DE.po`). Edita todas las cadenas de texto y salva.
 Después de eso, tienes que tener otro archivo igual con la extensión `.mo`.
 
 Como alternativa, puedes usar [Loco Translate](https://wordpress.org/plugins/loco-translate/)
