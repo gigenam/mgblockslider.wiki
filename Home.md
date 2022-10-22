@@ -264,16 +264,16 @@ To create new translations you need 3 files, 1 for the editor and two for the
 front-end site.
 
 Let's start with the editor, the controls. Go to the plugin folder and you will
-find a `language` folder. Copy and paste the `mgblockslider-es_AR-mgblockslider-slider-editor-script.json`
+find a `language` folder. Copy and paste the `mg-block-slider-es_AR-mg-block-slider-slider-editor-script.json`
 and change the language code in the name. For example, if you are from Germany:
-`mgblockslider-de_DE-mgblockslider-slider-editor-script.json`
+`mg-block-slider-de_DE-mg-block-slider-slider-editor-script.json`
 
 Then, open the file and change the `lang` attribute in the line 10 with `de_DE`
 and all the Spanish strings.
 
 Now for the front end. The easy way to do this is with the application [PoEdit](https://poedit.net).
-Open the `mgblockslider-es_AR.po` and save it with your language code (Again, 
-with German, `mgblockslider-de_DE.po`). Edit all strings and save. After that, 
+Open the `mg-block-slider-es_AR.po` and save it with your language code (Again, 
+with German, `mg-block-slider-de_DE.po`). Edit all strings and save. After that, 
 you need to have another file with `.mo` extension.
 
 Alternative, you can use [Loco Translate](https://wordpress.org/plugins/loco-translate/)
