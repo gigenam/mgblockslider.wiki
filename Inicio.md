@@ -148,6 +148,27 @@ Puedes cambiar entre controls claros y oscuros.
 **Altura mínima automática**: Todas las tarjetas van a tener el mismo alto. Esto
 es determinado por la más alta.
 
+En caso que quieras agregar múltiples bloques en una tarjeta con **altura mínima automática**
+activada, primero agregar un bloque de **grupo** para prevenir problemas. Con esta
+opción activa, cada hijo directo de la tarjeta va a ocupar el 100% del alto.
+
+Ejemplos:
+
+```
+/* Mal: Con esta configuración, solo veras el primer párrafo. */
+Tarjeta:
+    Párrafo
+    Párrafo
+    Párrafo
+
+/* Bien: Ahora puedes ver todo correctamente. */
+Tarjeta:
+    Grupo (or cubrir, columnas, etc)
+        Párrafo
+        Párrafo
+        Párrafo
+``` 
+
 <br>
 
 ### Avanzado
