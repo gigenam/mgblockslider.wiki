@@ -141,6 +141,27 @@ You can change between white and dark controls.
 **Auto minimum height**: All the slides will have the same height. This will
 determine by the tallest.
 
+In case you want to add multiple blocks in a single slide with **auto minimum height**
+active, first add a **group** block to prevent problems. With this option on, 
+every direct child of the slide will have 100% height.
+
+Examples:
+
+```
+/* Bad: With this setup, you will see only the first paragraph. */
+Slide:
+    Paragraph
+    Paragraph
+    Paragraph
+
+/* Good: Now you can see everything fine. */
+Slide:
+    Group (or cover, columns, etc)
+        Paragraph
+        Paragraph
+        Paragraph
+``` 
+
 <br>
 
 ### Advanced
