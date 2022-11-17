@@ -164,6 +164,22 @@ Slide:
 
 <br>
 
+### Lightbox
+
+**Open content on a lightbox**: You can open the slides in a full screen lightbox.
+
+**How to open the lightbox**: Select how to interact with the slides. Touching in
+any place of the current slide, or adding a `+` button. The button is useful when
+you have videos, because if you click on the slides, you will play/pause it.
+
+**Navigation arrows**: If you active the navigations, you can cycle though slides
+in full screen.
+
+**Show slides counter**: Show a counter on the top lef corner with 
+"current slide"/"total slides". Ex: 2/6.
+
+<br>
+
 ### Advanced
 
 **Restore everything to default**: Restore all the options to the default values.
