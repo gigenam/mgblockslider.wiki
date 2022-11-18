@@ -171,6 +171,23 @@ Tarjeta:
 
 <br>
 
+
+### Lightbox
+
+**Abrir contenido en lightbox**: Puedes abrir las tarjetas a tamaño completo.
+
+**Cómo abrir el lightbox**: Selecciona como interactuar con las tarjetas. Tocando en 
+cualquier parte de la tarjeta actual, o agregando un botón `+`. El botón es útil
+cuando tienes videos, porque si haces clic sobre estos, vas a pausarlo/pararlo.
+
+**Flechas de navegación**: Si activas la navegación, puedes ir cambiando las tarjetas
+a tamaño completo.
+
+**Mostrar contador de tarjetas**: Muestra un contador en la esquina superior izquierda
+con "Tarjeta actual"/"total de tarjetas". Ex: 2/6.
+
+<br>
+
 ### Avanzado
 
 **Restaurar a valores por defecto**: Restaura todas las opciones a sus valores
