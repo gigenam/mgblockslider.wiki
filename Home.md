@@ -31,9 +31,9 @@ You can add as many slides as you want, but be careful, too many can impact in
 the performance of your site.
 
 After that, it's time to add your first block inside the **slide**. Click on the
-**+** icon and select one of the pre-selected blocks to use. What happend, you can't
-find a specific block? Don't worry, you are seeing the _recommended_, but to
-access _any_ block, you can use a **group** or **columns** or any other block
+**+** icon and select one of the pre-selected blocks to use. What happend, you 
+can't find a specific block? Don't worry, you are seeing the _recommended_, but 
+to access _any_ block, you can use a **group** or **columns** or any other block
 that let you add any children.
 
 Again. You can add as many blocks inside a **slide**, but for images or videos
@@ -48,8 +48,8 @@ problem. That's why are two arrows in the top corners of the main slider block.
 The **right arrow** compact all the slides until you touch in one of them to edit.
 And compacts it again when you click outside.
 
-The **left arrow** will activate the super compact mode, and you will see only the
-slider title (here comes very handy to add a custom name).
+The **left arrow** will activate the super compact mode, and you will see only 
+the slider title (here comes very handy to add a custom name).
 
 After this first configuration, you can save and check how it looks in your site.
 Next Step, options and configurations.
@@ -75,15 +75,23 @@ Now you have a couple of panels. Let's star for top to bottom (excluding help).
 **Auto hide arrows**: Show the arrows only when put the mouse cursos over. Or
 when you click it on mobiles.
 
+**Vertical arrows**: Allows you to control the orientation of the arrows. can be 
+useful if vertical animations are selected. 
+
 **Arrows type**: You can select three. Default, square, and circle.
 
 **Pagination dots**: Add or remove one dot navigation per slide at the bottom.
 
-**Auto hide dots**: Show the dots only when put the mouse cursor over. Or
-when you click it on mobiles.
+**Auto hide dots**: Show the dots only when put the mouse cursor over. Or when 
+you click it on mobiles.
 
 **Paginations type**: You can select four. Circles, squares, circle with background
 and squares with background.
+
+**Floating paginations**: You can add the controls inside the slider.
+
+**Position** (pagination): Select in which part of the slider you want to add the 
+controls ( top | right | bottom | left ).
 
 **Thumbnails navigation**: If you have images or videos, you can show a navigation
 at the bottom, with little previews for each slide.
@@ -100,16 +108,16 @@ with left and right keyboard arrows.
 
 **Auto start animations**: Start the slide animations after the page is loaded.
 
-**Stop animations on hover**: Stop the animation when put the mouse cursor over. Or
-when you click it on mobiles.
-
-**Animation type**: You can select four animations. Swipe, fade, card, and no
-animations (this last one is mostly for accessibility, just change slide instantly).
+**Stop animations on hover**: Stop the animation when put the mouse cursor over.
+Or when you click it on mobiles.
 
 **Vertical animations**: By default, the animations runs horizontal. Check this
 for vertical animations.
 
-**Transition type**: You can select the default CSS transitions like linear, ease, 
+**Animation type**: You can select four animations. Swipe, fade, card, and no
+animations (this last one is mostly for accessibility, just change slide instantly).
+
+**Transition type**: You can select the default CSS transitions like linear, ease,
 etc. And custom for using `steps()` or `cubic-bezier()`. Learn more about
 [here](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-timing-function#syntax)
 and check out [cubic-bezier.com](https://cubic-bezier.com/) for easy copy and
@@ -144,23 +152,6 @@ determine by the tallest.
 In case you want to add multiple blocks in a single slide with **auto minimum height**
 active, first add a **group** block to prevent problems. With this option on, 
 every direct child of the slide will have 100% height.
-
-Examples:
-
-```
-/* Bad: With this setup, you will see only the first paragraph. */
-Slide:
-    Paragraph
-    Paragraph
-    Paragraph
-
-/* Good: Now you can see everything fine. */
-Slide:
-    Group (or cover, columns, etc)
-        Paragraph
-        Paragraph
-        Paragraph
-``` 
 
 <br>
 
