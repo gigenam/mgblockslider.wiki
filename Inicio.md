@@ -78,6 +78,9 @@ la ayuda).
 **Auto ocultar flechas**: Muestra las flechas solo cuando el puntero pasa por
 arriba. O cuando haces clic en móviles.
 
+**Flechas verticales**: Permite controlar la orientación de las flechas.
+Puede resultar útil si se selecciona las animaciones verticales. 
+
 **Tipo de flechas**: Puedes seleccionar tres. Por defecto, cubos y círculos.
 
 **Puntos de paginación**: Agrega o quita un punto por cada tarjeta debajo del slider.
@@ -87,6 +90,11 @@ arriba. O cuando haces clic en móviles.
 
 **Tipo de paginación**: Puedes seleccionar cuatro. Círculos, cubos, círculos con
 fondo y cubos con fondo.
+
+**Paginación flotante**: Puedes agregar los controles dentro de las trajetas.
+
+**Posición** (de paginación): Selecciona en que parte del slider quieres agregar
+los controles ( arriba | derecha | abajo | izquierda ).
 
 **Navegación con miniaturas**: Si tienes imágenes o videos, puedes mostrar una
 navegación debajo del slider con pequeñas vistas previas.
@@ -107,12 +115,12 @@ página.
 **Para animaciones al interactuar**: Para las animaciones cuando el puntero pasa
 por arriba. O cuando haces clic en móviles.
 
+**Animaciones verticales**: Por defecto, las animaciones son horizontales. Activa
+esto para hacerlas verticales.
+
 **Tipo de animación**: Puedes seleccionar cuatro animaciones. Deslizar, desvanecer,
 tarjetas, y sin animación (Este último es principalmente para accesibilidad, sólo
 cambia las tarjetas de forma instantanea).
-
-**Animaciones verticales**: Por defecto, las animaciones son horizontales. Activa
-esto para hacerlas verticales.
 
 **Tipo de transición**: Puedes seleccionar las transiciones CSS por defecto, como
 linear, ease, etc. Y agregar personalizadas con `steps()` o `cubic-bezier()`.
@@ -151,23 +159,6 @@ es determinado por la más alta.
 En caso que quieras agregar múltiples bloques en una tarjeta con **altura mínima automática**
 activada, primero agregar un bloque de **grupo** para prevenir problemas. Con esta
 opción activa, cada hijo directo de la tarjeta va a ocupar el 100% del alto.
-
-Ejemplos:
-
-```
-/* Mal: Con esta configuración, solo veras el primer párrafo. */
-Tarjeta:
-    Párrafo
-    Párrafo
-    Párrafo
-
-/* Bien: Ahora puedes ver todo correctamente. */
-Tarjeta:
-    Grupo (or cubrir, columnas, etc)
-        Párrafo
-        Párrafo
-        Párrafo
-``` 
 
 <br>
 
